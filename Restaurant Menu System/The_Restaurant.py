@@ -1,6 +1,5 @@
 #------------------------------------------
-#Name: Ranim Nabeel Heliwa
-# 2320231061
+#Ranim
 #------------------------------------------
 
 from abc import abstractmethod
