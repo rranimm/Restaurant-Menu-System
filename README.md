@@ -114,6 +114,4 @@ The program will then display your full order.
 
 ---
 
-## 👩‍💻 Author
 
-**Ranim Nabeel Heliwa**
